@@ -1,6 +1,7 @@
 # Apple Bento UI Skill
 
 <p align="left">
+  <a href="https://patricxgavkare.github.io/apple-bento-ui-skill/"><img src="https://img.shields.io/badge/Live_Demo-Open_Preview-0071e3?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
   <img src="https://img.shields.io/badge/Agent_Skill-Compatible-0071e3?style=flat-square" alt="Agent Skill" />
   <img src="https://img.shields.io/badge/Themes-Light_%26_Pro_Dark-1d1d1f?style=flat-square" alt="Light & Pro Dark" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="MIT License" /></a>
@@ -9,6 +10,14 @@
 A downloadable agent skill that captures an **Apple.com-inspired Bento frontend design system** — complete with Light & Pro Dark themes, SF Pro / Inter typography, frosted glass sticky navigation, segmented pill controls, Bento KPI cards, fitness-style conic rings, multi-step interactive wizards, audit tables, leaderboards, and theme-reactive Chart.js visualizations.
 
 When installed in Antigravity, Claude Code, Cursor, or any Agent Skills-compatible environment, your AI assistant can generate new websites and dashboards with this exact look, typography, spacing, and component behavior.
+
+> **[Launch Live Interactive Demo](https://patricxgavkare.github.io/apple-bento-ui-skill/)** *(Try the Light & Pro Dark theme toggle and Chart.js visualizations directly in your browser.)*
+
+## Preview: Light & Pro Dark Themes
+
+| Light Mode (`#fbfbfd`) | Pro Dark Mode (`#000000`) |
+| :---: | :---: |
+| ![Apple Bento UI Light Mode](docs/preview-light.png) | ![Apple Bento UI Pro Dark Mode](docs/preview-dark.png) |
 
 ## Used In Production
 
