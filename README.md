@@ -1,8 +1,19 @@
 # Apple Bento UI Skill
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Agent_Skill-Compatible-0071e3?style=flat-square" alt="Agent Skill" />
+  <img src="https://img.shields.io/badge/Themes-Light_%26_Pro_Dark-1d1d1f?style=flat-square" alt="Light & Pro Dark" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="MIT License" /></a>
+</p>
+
 A downloadable agent skill that captures an **Apple.com-inspired Bento frontend design system** — complete with Light & Pro Dark themes, SF Pro / Inter typography, frosted glass sticky navigation, segmented pill controls, Bento KPI cards, fitness-style conic rings, multi-step interactive wizards, audit tables, leaderboards, and theme-reactive Chart.js visualizations.
 
 When installed in Antigravity, Claude Code, Cursor, or any Agent Skills-compatible environment, your AI assistant can generate new websites and dashboards with this exact look, typography, spacing, and component behavior.
+
+## Used In Production
+
+- **[AquaSync](https://github.com/patricxGavkare/AquaSync)** — Smart-city predictive municipal irrigation dashboard
+- **[EcoTrack-AI](https://github.com/patricxGavkare/EcoTrack-AI)** — Personal carbon footprint & green impact tracker
 
 ## What's Inside
 
@@ -10,6 +21,7 @@ When installed in Antigravity, Claude Code, Cursor, or any Agent Skills-compatib
 apple-bento-ui-skill/
 ├── SKILL.md                        # Core skill instructions & workflow
 ├── README.md                       # Installation & usage guide
+├── LICENSE                         # MIT License
 ├── references/
 │   ├── design-tokens.md            # Full Light & Dark color palette, fonts, radii, shadows
 │   ├── components.md               # HTML + CSS blueprints for every UI pattern
@@ -47,3 +59,7 @@ Or open [`resources/starter-template.html`](./resources/starter-template.html) d
 - **Typography**: `"SF Pro Display"` / `"SF Pro Text"` with Google Fonts `Inter` (`400–700`) fallback, `"SF Mono"` for telemetry/code, tight Apple letter-spacing, and `tabular-nums` on numeric readouts.
 - **Navigation**: Sticky frosted glass header (`backdrop-filter: saturate(180%) blur(20px)`) with a centered `.apple-nav-segmented` pill control and floating profile popover.
 - **Components**: Hero banner with gradient headline & floating stat tiles, 4-column Bento KPI grid with conic-gradient progress ring, quick action strip, 4-step MCQ wizard with dashed receipt card, filterable audit table, gamification badges/challenges, community leaderboard, and Chart.js 4.x presets.
+
+## License
+
+MIT — see [LICENSE](LICENSE) for details. Built by [Pratik Gavkare](https://github.com/patricxGavkare).

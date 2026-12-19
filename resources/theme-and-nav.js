@@ -28,7 +28,11 @@
     if (!container) return;
     const toast = document.createElement('div');
     toast.className = 'toast';
-    toast.innerHTML = `<span class="status-dot"></span><span>${message}</span>`;
+    const dot = document.createElement('span');
+    dot.className = 'status-dot';
+    const text = document.createElement('span');
+    text.textContent = String(message);
+    toast.append(dot, text);
     container.appendChild(toast);
     setTimeout(() => toast.remove(), 3000);
   }
