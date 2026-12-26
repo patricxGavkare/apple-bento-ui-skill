@@ -21,7 +21,6 @@ When installed in Antigravity, Claude Code, Cursor, or any Agent Skills-compatib
 
 ## Used In Production
 
-- **[AquaSync](https://github.com/patricxGavkare/AquaSync)** — Smart-city predictive municipal irrigation dashboard
 - **[EcoTrack-AI](https://github.com/patricxGavkare/EcoTrack-AI)** — Personal carbon footprint & green impact tracker
 
 ## What's Inside
